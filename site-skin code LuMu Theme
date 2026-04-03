@@ -1,0 +1,82 @@
+/* ==============================================
+   橹穆 AO3 主题皮肤 (Lumu AO3 Theme)
+   作者：豆包AI助手
+   适配：AO3 全站，仅正文生效，列表页/导航栏完全清晰
+   配色：樱花粉 #FFB7DD / 淡天蓝 #99CCFF（橹穆应援色）
+   ============================================== */
+
+/* 🔴 核心：仅在【单篇作品正文】生效，列表页/预览页不生效 */
+.work-show .userstuff p, 
+.work-show .userstuff h1, 
+.work-show .userstuff h2, 
+.work-show .userstuff h3, 
+.work-show .userstuff h4 {
+  /* 蓝粉渐变文字（橹穆应援色） */
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  background-image: linear-gradient(90deg, #FFB7DD 0%, #99CCFF 50%, #FFB7DD 100%) !important;
+  
+  /* 宋体 + 舒适阅读字号 */
+  font-family: "SimSun", "宋体", serif !important;
+  font-size: 17px !important;
+  
+  /* 行间距、字间距、段间距优化 */
+  line-height: 1.8 !important;
+  letter-spacing: 0.6px !important;
+}
+
+/* 标题单独放大，更醒目 */
+.work-show .userstuff h1, 
+.work-show .userstuff h2, 
+.work-show .userstuff h3, 
+.work-show .userstuff h4 {
+  font-size: 22px !important;
+  line-height: 1.6 !important;
+  letter-spacing: 1px !important;
+  margin: 1.5em 0 0.8em 0 !important;
+}
+
+/* 段落间距优化，阅读更舒适 */
+.work-show .userstuff p {
+  margin-bottom: 1.2em !important;
+  text-align: justify !important;
+}
+
+/* 🔴 正文内链接样式（仅正文生效） */
+.work-show .userstuff a {
+  background-image: linear-gradient(90deg, #FFB7DD 0%, #99CCFF 50%, #FFB7DD 100%) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  text-decoration: underline !important;
+}
+.work-show .userstuff a:hover {
+  background-image: linear-gradient(90deg, #FF99CC 0%, #6699FF 50%, #FF99CC 100%) !important;
+  transition: all 0.3s ease !important;
+}
+
+/* 🟢 页面其他所有元素（列表页、导航栏、按钮、侧边栏等）完全恢复正常 */
+*:not(.work-show .userstuff p):not(.work-show .userstuff h1):not(.work-show .userstuff h2):not(.work-show .userstuff h3):not(.work-show .userstuff h4):not(.work-show .userstuff a) {
+  color: #333333 !important;
+  background: none !important;
+  background-clip: initial !important;
+  -webkit-background-clip: initial !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+}
+
+/* 🟢 页面背景优化（柔和不抢字，呼应应援色） */
+body {
+  background: linear-gradient(180deg, #F8F0FF 0%, #F0F8FF 100%) !important;
+  background-attachment: fixed !important;
+}
+
+/* 🟢 正文区域纯白底，保证文字高对比度，彻底解决看不清 */
+.work-show .userstuff {
+  background: #ffffff !important;
+  padding: 30px !important;
+  border-radius: 12px !important;
+  box-shadow: 0 2px 10px rgba(153, 204, 255, 0.15) !important;
+  border: 1px solid rgba(255, 183, 221, 0.2) !important;
+}
